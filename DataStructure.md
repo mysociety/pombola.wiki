@@ -1,9 +1,13 @@
-# How people and jobs are stored
+# How data is stored
+
+Data is stored in quite a loose manner so that it will be flexible. Note that the way data is presented may be very different from the way it is stored. The structure is a work in progress and will change to accommodate the data that we need to store.
 
 ## People
+
 Each person has a single entry in the system. This one person entry is then linked to the various positions that they have held.
 
 ## Jobs
+
 We store jobs as 'positions' internally. A position is simply a person being linked to an organisation with a start and end date. For example Joe Bloggs might be a member of the Freedom Party:
 
     person: joe-bloggs
@@ -39,3 +43,7 @@ We treat aspirants the same way - it is just a position held. So Joe Bloggs woul
     end-date: 15 May 2010
 
 The `start-date` would be when he announced that he was running and the `end-date` would be the election. It will be possible to have people run for several seats at once if that is needed.
+
+## Job Titles
+
+We store a set of job titles separately to prevent misspellings. Currently there are no constraints between job titles and organisations.

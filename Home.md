@@ -8,3 +8,8 @@ Documentation is a work-in-progress - please correct any errors you see.
 
 * [Tasks](Tasks)
 * [Slugs - what they are and how to create them](Slugs)
+
+## Development notes
+
+* [Selenium Testing](SeleniumTesting)
+

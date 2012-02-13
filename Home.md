@@ -7,7 +7,7 @@ Documentation is a work-in-progress - please correct any errors you see.
 ## Parts of the system
 
 * [[Tasks]]
-* [Slugs - what they are and how to create them](Slugs)
+* [[Slugs]] - what they are and how to create them
 
 ## Development notes
 
